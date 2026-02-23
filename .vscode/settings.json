@@ -1,0 +1,6 @@
+{
+    "gitdoc.enabled": true,
+    "files.autoSave": "afterDelay",
+    "editor.autoClosingBrackets": "always",
+    "editor.autoClosingQuotes": "never"
+}
